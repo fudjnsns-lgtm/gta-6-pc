@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTA6-PC Launcher</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg,#101018,#30202d,#101018);
+  color: white;
+  font-family: Arial, sans-serif;
+  display: grid;
+  place-items: center;
+}
+.panel {
+  width: min(90%,650px);
+  padding: 45px;
+  background: #17171feF;
+  border: 1px solid #a34b75;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 70px #0009;
+}
+h1 { font-size: 46px; margin-bottom: 5px; }
+h1 span { color: #ff668e; }
+p { color: #bbb; }
+.status {
+  margin: 30px 0;
+  padding: 15px;
+  background: #252530;
+  border-radius: 9px;
+  color: #ffbd76;
+}
+button {
+  background: #ed527d;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 15px 35px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover { background: #ff7398; }
+small { display:block; color:#888; margin-top:25px; }
+</style>
+</head>
+<body>
+<div class="panel">
+  <h1>GTA <span>6</span> PC</h1>
+  <p>COMMUNITY PROJECT</p>
+  <div class="status" id="status">
+    Launcher initialized
+  </div>
+  <button onclick="checkGame()">CHECK GAME</button>
+  <small>Unofficial community project · Windows</small>
+</div>
+<script>
+function checkGame() {
+  document.getElementById("status").textContent =
+    "Game files not configured. Official game installation required.";
+}
+</script>
+</body>
+</html>
